@@ -54,14 +54,17 @@
 
 📫 Let's Connect!
 <div align="center">
-https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-000?style=for-the-badge&logo=vercel&logoColor=00FF88
-https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white
-https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
-https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white
-
+!(https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-000?style=for-the-badge&logo=vercel&logoColor=00FF88)
+!(https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
+!(https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+!(https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
 </div>
-<div align="center"><img src="https://komarev.com/ghpvc/?username=MisterHassan34&color=00FF88&style=flat-square&label=Profile+Views" />
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=MisterHassan34&color=00FF88&style=flat-square&label=Profile+Views" />
+</div>
 ⭐️ From MisterHassan34
+
 
 </div>
     projects: 10
